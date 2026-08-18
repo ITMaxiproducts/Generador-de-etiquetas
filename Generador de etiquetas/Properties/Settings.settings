@@ -1,0 +1,12 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Generador_de_etiquetas.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="RutaSalida" Type="System.String" Scope="User">
+      <Value Profile="(Default)">\\bartender\Ficheros</Value>
+    </Setting>
+    <Setting Name="RutaPdf" Type="System.String" Scope="User">
+      <Value Profile="(Default)">\\bartender\Impresiones PDF</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

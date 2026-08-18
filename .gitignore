@@ -1,0 +1,72 @@
+# ===============
+# Resultados de compilación (.NET / Visual Studio)
+# ===============
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebug[Pp]ublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+[Aa]pp_[Bb]uild/
+[Aa]pp_[Dd]ata/
+
+# ===============
+# Archivos de usuario / IDE (Visual Studio)
+# ===============
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+*.dbmdl
+*.jfm
+*.pidb
+*.svclog
+
+# ===============
+# NuGet (se restaura solo, no se versiona)
+# ===============
+packages/
+*.nupkg
+*.snupkg
+[Nn]uGetPackages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ===============
+# Runtimes / instaladores de terceros (redistribuibles pesados)
+# ===============
+Runtimes/
+
+# ===============
+# Resultados de test
+# ===============
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# ===============
+# Archivos de sistema operativo
+# ===============
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ===============
+# Temporales / backups
+# ===============
+*.tmp
+*.bak
+*.swp
+*~
